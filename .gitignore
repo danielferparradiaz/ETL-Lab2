@@ -1,0 +1,14 @@
+# Databases (generated artifact)
+database/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs
+logs/
+
+# OS / editor
+.DS_Store
